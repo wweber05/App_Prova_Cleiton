@@ -1,0 +1,31 @@
+{"_e":"root:init","_t":1781407223523,"format":"v0-jsonl","version":"56.1.15"}
+{"_e":"env:mode","_t":1781407223524,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1781407223527,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1781407223820,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../..\\..\\app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1781407224271,"serverRoot":"../..\\..","projectRoot":"../..\\..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"metro:instantiate","_t":1781407230980,"atlas":false,"workers":8,"host":"::","port":8081}
+{"_e":"metro:bundling:started","_t":1781407233481,"id":"1","platform":"web","environment":null,"entry":"node_modules\\expo\\AppEntry.js"}
+{"_e":"metro:bundling:progress","_t":1781407233482,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1781407233488,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1781407234173,"id":"1","progress":0.010000000000000002,"total":1,"current":1}
+{"_e":"metro:bundling:progress","_t":1781407234281,"id":"1","progress":0.09,"total":6,"current":3}
+{"_e":"metro:bundling:progress","_t":1781407234382,"id":"1","progress":0.17361111111111113,"total":12,"current":5}
+{"_e":"metro:bundling:progress","_t":1781407234489,"id":"1","progress":0.28444444444444444,"total":15,"current":8}
+{"_e":"metro:bundling:progress","_t":1781407235260,"id":"1","progress":0.36,"total":15,"current":9}
+{"_e":"metro:bundling:progress","_t":1781407235361,"id":"1","progress":0.36,"total":35,"current":21}
+{"_e":"metro:bundling:progress","_t":1781407235473,"id":"1","progress":0.3748438150770512,"total":49,"current":30}
+{"_e":"metro:bundling:progress","_t":1781407235573,"id":"1","progress":0.4373048907388137,"total":62,"current":41}
+{"_e":"metro:bundling:progress","_t":1781407235689,"id":"1","progress":0.4373048907388137,"total":73,"current":46}
+{"_e":"metro:bundling:progress","_t":1781407235789,"id":"1","progress":0.4373048907388137,"total":88,"current":55}
+{"_e":"metro:bundling:progress","_t":1781407235896,"id":"1","progress":0.4957309454394003,"total":98,"current":69}
+{"_e":"metro:bundling:progress","_t":1781407235997,"id":"1","progress":0.4957309454394003,"total":116,"current":81}
+{"_e":"metro:bundling:progress","_t":1781407236097,"id":"1","progress":0.5597256515775034,"total":135,"current":101}
+{"_e":"metro:bundling:progress","_t":1781407236198,"id":"1","progress":0.7718877551020408,"total":140,"current":123}
+{"_e":"metro:bundling:progress","_t":1781407236298,"id":"1","progress":0.9395912529639805,"total":163,"current":158}
+{"_e":"metro:bundling:progress","_t":1781407236407,"id":"1","progress":0.9888580256546299,"total":179,"current":178}
+{"_e":"metro:bundling:progress","_t":1781407237056,"id":"1","progress":0.999,"total":179,"current":179}
+{"_e":"metro:bundling:progress","_t":1781407237163,"id":"1","progress":0.999,"total":181,"current":181}
+{"_e":"metro:bundling:done","_t":1781407237229,"id":"1","total":181,"ms":3747.4696}
+{"_e":"metro:client_log","_t":1781407237362,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1781407237363,"level":"warn","data":["\"shadow*\" style props are deprecated. Use \"boxShadow\"."]}
+{"_e":"metro:client_log","_t":1781407237363,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}

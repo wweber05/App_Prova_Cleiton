@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "Obrigado, Cleiton",
+    "slug": "obrigado-cleiton",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#1f2937"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#1f2937"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
